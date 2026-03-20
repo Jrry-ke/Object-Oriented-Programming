@@ -1,0 +1,41 @@
+# a Pizza Shop Example
+print("=== CLASSES AND OBJECTS ===")
+print()
+
+# Class 1: Pizza
+class Pizza:
+    def __init__(self, size, toppings):
+        self.size = size
+        self.toppings = toppings
+    
+    def show_pizza(self):
+        print(f" {self.size} pizza with {self.toppings}")
+
+# Class 2: Drink
+class Drink:
+    def __init__(self, name, flavor):
+        self.name = name
+        self.flavor = flavor
+    
+    def show_drink(self):
+        print(f" {self.name} - {self.flavor} flavor")
+
+# Create objects (orders)
+pizza1 = Pizza("Large", "Pepperoni, Cheese")
+drink1 = Drink("Cola", "Classic")
+
+# Use objects
+print("1. Pizza order:")
+pizza1.show_pizza()
+print()
+
+print("2. Drink order:")
+drink1.show_drink()
+print()
+
+print("3. Order details:")
+print(f"Pizza size: {pizza1.size}")
+print(f"Drink flavor: {drink1.flavor}")
+print()
+
+ 

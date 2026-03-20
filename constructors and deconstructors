@@ -1,0 +1,30 @@
+# Simple Constructor and Destructor - Flower Garden Example
+print("=== CONSTRUCTOR & DESTRUCTOR ===")
+print()
+
+class Flower:
+    def __init__(self, color, name):
+        # CONSTRUCTOR - runs when flower is planted
+        print(f"🌸 CONSTRUCTOR: Planted {color} {name}!")
+        self.color = color
+        self.name = name
+    
+    def bloom(self):
+        print(f"💐 {self.name} is blooming beautifully!")
+    
+    def __del__(self):
+        # DESTRUCTOR - runs when flower is removed
+        print(f"🍂 DESTRUCTOR: {self.name} flower has wilted.")
+
+# Plant flowers (constructor runs automatically)
+flower1 = Flower("Red", "Rose")
+flower2 = Flower("Yellow", "Sunflower")
+
+# Enjoy flowers
+flower1.bloom()
+flower2.bloom()
+
+print("\n--- Garden cleanup ---")
+# Remove flowers (destructor runs automatically)
+del flower1
+del flower2
